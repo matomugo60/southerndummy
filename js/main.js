@@ -54,7 +54,7 @@ $('#pn').onclick=()=>{ps=Math.min(PAY.length-1,ps+1);drawP()};$('#pp').onclick=(
 
 /* Loan estimator (published limits only) */
 const dep=$('#dep'),upd=()=>{const d=+dep.value;$('#depOut').textContent=KES(d);
- $('#estRes').innerHTML=[['Agricultural, business and development loans',4*d,'up to 4 times your deposits'],['Group loans',5*d,'up to 5 times your group savings'],['Self-guaranteed borrowing',.8*d,'up to 80% of your savings, at 12% p.a.'],['Jikwamue mobile loan',Math.min(.7*d,50000),'70% of Super Save deposits, max KES 30,000, one month']].map(([a,v,s])=>`<li><span>${a}<small>${s}</small></span><b>${KES(v)}</b></li>`).join('')};
+ $('#estRes').innerHTML=[['Agricultural, business and development loans',4*d,'up to 4 times your deposits'],['Group loans',5*d,'up to 5 times your group savings'],['Self-guaranteed borrowing',.8*d,'up to 80% of your savings, at 12% p.a.'],['Jikwamue mobile loan',Math.min(.7*d,50000),'70% of Super Save deposits, max KES 50,000, one month']].map(([a,v,s])=>`<li><span>${a}<small>${s}</small></span><b>${KES(v)}</b></li>`).join('')};
 dep.oninput=upd;upd();
 
 /* Jikwamue demo phone */
