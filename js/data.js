@@ -13,9 +13,9 @@ const SITE={
 const SAVINGS=[
  {id:'supersave',g:'save',name:'Supersave Deposits',tag:'Catch your dreams',url:'supersave-deposits',
   f:['Earns interest annually','Get loans up to 4 times your deposits','Free internal standing order','Self-guaranteed borrowing of up to 80% of your savings at 12% p.a. only','Use Paybill number 512700 to boost deposits'],
-  r:['An account with the Sacco','Be a full member with KES 5,000 in share capital','Minimum monthly contributions of KES 200']},
+  r:['An account with the Sacco','Be a full member with KES 10,000 in share capital','Minimum monthly contributions of KES 200']},
  {id:'fixed',g:'save',name:'Fixed Deposit Account',tag:'Let your golden eggs hatch the golden chicks',url:'fixed-deposit-account',
-  f:['Flexible terms of 3, 6, 9 or 12 months','Negotiable interest rates','Can be used to secure loans'],r:['An account with the Sacco','Be a full member with KES 5,000 in share capital']},
+  f:['Flexible terms of 3, 6, 9 or 12 months','Negotiable interest rates','Can be used to secure loans'],r:['An account with the Sacco','Be a full member with KES 10,000 in share capital']},
  {id:'juniors',g:'save',name:'Smart Juniors Account',tag:'The account that grows with your junior',url:'smart-juniors-account',
   f:['Free to open','Minimum operating balance KES 1,000','Home bank availed on attaining the minimum balance','Annual fun day that helps your junior build valuable future networks','Free internal standing order','Attractive interest rate of 3% per annum','Easy to save through home bank, Paybill 512700, standing order and mobile sales agents'],
   r:['Original ID card or passport of parent','Copy of birth certificate of the child','Copy of KRA PIN of parent']},
